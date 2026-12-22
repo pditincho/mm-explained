@@ -1,7 +1,7 @@
 This is a reconstructed and commented disassembly of the C64 implementation of Maniac Mansion, for educational and research purposes only.
 It includes the main engine code, as well as the special disk loaders used.
 
-100% of the code is now commented. There are some naming and explanation improvements still pending.
+100% of the code is commented. The whole equivalent source code is reconstructed. 
 
 I'm sure I'm not the first to analyze the code, as crackers of old necessarily had to do so to defeat copy protection. 
 And at least one modern conversion to cartridge format exists, which forced the author to do analysis at a relatively deep level.
@@ -9,6 +9,23 @@ And at least one modern conversion to cartridge format exists, which forced the 
 My goal is to preserve and document one of the culturally and technically significant videogames of its era, from the implementation side.
 
 Corrections and improvements are welcome. Hope you have fun.
+
+## Important clarification ##
+
+**No AI was used at all** to do the following activities:
+* static code analysis
+* using debuggers to perform runtime analysis
+* figuring out the usage, purpose and manner of operation of literals, memory locations, variables, data structures, routines, etc.
+* figuring out all algorithms and techniques
+* picking names for variables, constants, routines, modules and any other important symbols
+* creating inline comments
+* creating routine and module headers
+* reorganizing and regrouping routines into modules
+* creating pseudocode
+* writing the overarching explanations of how things work (including the loader stages)
+
+Which means that all of the valuable and essential activities were done by humans, manually and by figuring it out. This took roughly 120 hours spread over 4 months.
+
 
 
 ## How to understand what you're looking at
